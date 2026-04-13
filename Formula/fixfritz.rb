@@ -5,21 +5,21 @@
 class Fixfritz < Formula
   desc "CLI for AVM FRITZ!Box routers — inspect, diagnose, and manage from the terminal"
   homepage "https://github.com/kianhub/fixfritz"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/kianhub/fixfritz/releases/download/v0.1.0/fixfritz_0.1.0_darwin_amd64.tar.gz"
-      sha256 "ad05bd25f1a500f2025b825640a3d9b7e1f2359e694103a7a98529926d1cfca0"
+      url "https://github.com/kianhub/fixfritz/releases/download/v0.2.0/fixfritz_0.2.0_darwin_amd64.tar.gz"
+      sha256 "e4f94fa349de51d455e32dd71681163e2eb337a913f7d8db77b5e811e90bf7d4"
 
       define_method(:install) do
         bin.install "fixfritz"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/kianhub/fixfritz/releases/download/v0.1.0/fixfritz_0.1.0_darwin_arm64.tar.gz"
-      sha256 "aff3555b225a355bb7d5cba572c98771d077ab5525ef08f22ad03648a2432976"
+      url "https://github.com/kianhub/fixfritz/releases/download/v0.2.0/fixfritz_0.2.0_darwin_arm64.tar.gz"
+      sha256 "8b4dacbfe33b42a0112a1f4a24f027774eff04d793fa1a876532b544c2db799d"
 
       define_method(:install) do
         bin.install "fixfritz"
@@ -29,15 +29,15 @@ class Fixfritz < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kianhub/fixfritz/releases/download/v0.1.0/fixfritz_0.1.0_linux_amd64.tar.gz"
-      sha256 "9ba4ad8128557904d050dfe1d7db0e9535990a0753f25a067507d4cf0dc367de"
+      url "https://github.com/kianhub/fixfritz/releases/download/v0.2.0/fixfritz_0.2.0_linux_amd64.tar.gz"
+      sha256 "a3aa61a3ab45dfb94ea85a1b5437b7466cb4eeb7197829ec12d923eafe61f289"
       define_method(:install) do
         bin.install "fixfritz"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kianhub/fixfritz/releases/download/v0.1.0/fixfritz_0.1.0_linux_arm64.tar.gz"
-      sha256 "0d610166ae412ae5745e29087d4c15ee37e8fee394117dc258f3e4098aca82b6"
+      url "https://github.com/kianhub/fixfritz/releases/download/v0.2.0/fixfritz_0.2.0_linux_arm64.tar.gz"
+      sha256 "70ceb43b1e06475195345b012aaa00396aee0af8e594331f2970086e0276322e"
       define_method(:install) do
         bin.install "fixfritz"
       end
